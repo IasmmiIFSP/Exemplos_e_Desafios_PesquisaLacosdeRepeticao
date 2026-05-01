@@ -1,0 +1,3 @@
+for await (variavel of iteravel) {
+   // instruções
+}
